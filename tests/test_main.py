@@ -6,4 +6,4 @@ def test_calculator():
     assert ins.addition(3, 5) == 8
     assert ins.minus(10, 3) == 7
     assert ins.divide(100, 5) == 20
-    assert ins.percentage(100, 5) == 5
+    assert ins.percentage(100, 5) == "5.0%"
